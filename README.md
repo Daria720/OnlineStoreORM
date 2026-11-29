@@ -1,30 +1,15 @@
-# OnlineStoreORM (Лабораторна робота № 8, Варіант 4)
+# OnlineStoreORM (Р›Р°Р±РѕСЂР°С‚РѕСЂРЅР° СЂРѕР±РѕС‚Р° в„– 8, Р’Р°СЂС–Р°РЅС‚ 4)
 
-Консольний застосунок C++20 для роботи з базою даних SQLite через бібліотеку `sqlite_orm` та SQLite C API на прикладі предметної області **«Система обробки замовлень інтернет-магазину»** (`Customer` 1:N `Order`).
+РљРѕРЅСЃРѕР»СЊРЅРёР№ Р·Р°СЃС‚РѕСЃСѓРЅРѕРє C++20 РґР»СЏ СЂРѕР±РѕС‚Рё Р· Р±Р°Р·РѕСЋ РґР°РЅРёС… SQLite С‡РµСЂРµР· Р±С–Р±Р»С–РѕС‚РµРєСѓ `sqlite_orm` С‚Р° SQLite C API РЅР° РїСЂРёРєР»Р°РґС– РїСЂРµРґРјРµС‚РЅРѕС— РѕР±Р»Р°СЃС‚С– **В«РЎРёСЃС‚РµРјР° РѕР±СЂРѕР±РєРё Р·Р°РјРѕРІР»РµРЅСЊ С–РЅС‚РµСЂРЅРµС‚-РјР°РіР°Р·РёРЅСѓВ»** (`Customer` 1:N `Order`).
 
-## Структура проєкту
-- `include/Customer.h`, `include/Order.h` — моделі сутностей.
-- `include/Database.h` — конфігурація ORM-відображення (`make_storage`, `make_table`, `foreign_key`).
-- `include/ICustomerRepository.h`, `include/SQLiteCustomerRepository.h`, `src/SQLiteCustomerRepository.cpp` — реалізація патерна Repository.
-- `include/TestData.h`, `src/TestData.cpp` — генерація тестового набору даних (5 клієнтів, 15 замовлень).
-- `src/main.cpp` — демонстраційні сценарії (Raw SQLite C API vs ORM, CRUD, вибірки/агрегація/JOIN, транзакції COMMIT/ROLLBACK).
+## РЎС‚СЂСѓРєС‚СѓСЂР° РїСЂРѕС”РєС‚Сѓ
+- `include/Customer.h`, `include/Order.h` вЂ” РјРѕРґРµР»С– СЃСѓС‚РЅРѕСЃС‚РµР№.
+- `include/Database.h` вЂ” РєРѕРЅС„С–РіСѓСЂР°С†С–СЏ ORM-РІС–РґРѕР±СЂР°Р¶РµРЅРЅСЏ (`make_storage`, `make_table`, `foreign_key`).
+- `include/ICustomerRepository.h`, `include/SQLiteCustomerRepository.h`, `src/SQLiteCustomerRepository.cpp` вЂ” СЂРµР°Р»С–Р·Р°С†С–СЏ РїР°С‚РµСЂРЅР° Repository.
+- `include/TestData.h`, `src/TestData.cpp` вЂ” РіРµРЅРµСЂР°С†С–СЏ С‚РµСЃС‚РѕРІРѕРіРѕ РЅР°Р±РѕСЂСѓ РґР°РЅРёС… (5 РєР»С–С”РЅС‚С–РІ, 15 Р·Р°РјРѕРІР»РµРЅСЊ).
+- `src/main.cpp` вЂ” РґРµРјРѕРЅСЃС‚СЂР°С†С–Р№РЅС– СЃС†РµРЅР°СЂС–С— (Raw SQLite C API vs ORM, CRUD, РІРёР±С–СЂРєРё/Р°РіСЂРµРіР°С†С–СЏ/JOIN, С‚СЂР°РЅР·Р°РєС†С–С— COMMIT/ROLLBACK).
 
-## Збирання та запуск
-```bash
-cmake --preset default
-cmake --build build
-./build/OnlineStoreORM.exe# OnlineStoreORM (Лабораторна робота № 8, Варіант 4)
-
-Консольний застосунок C++20 для роботи з базою даних SQLite через бібліотеку `sqlite_orm` та SQLite C API на прикладі предметної області **«Система обробки замовлень інтернет-магазину»** (`Customer` 1:N `Order`).
-
-## Структура проєкту
-- `include/Customer.h`, `include/Order.h` — моделі сутностей.
-- `include/Database.h` — конфігурація ORM-відображення (`make_storage`, `make_table`, `foreign_key`).
-- `include/ICustomerRepository.h`, `include/SQLiteCustomerRepository.h`, `src/SQLiteCustomerRepository.cpp` — реалізація патерна Repository.
-- `include/TestData.h`, `src/TestData.cpp` — генерація тестового набору даних (5 клієнтів, 15 замовлень).
-- `src/main.cpp` — демонстраційні сценарії (Raw SQLite C API vs ORM, CRUD, вибірки/агрегація/JOIN, транзакції COMMIT/ROLLBACK).
-
-## Збирання та запуск
+## Р—Р±РёСЂР°РЅРЅСЏ С‚Р° Р·Р°РїСѓСЃРє
 ```bash
 cmake --preset default
 cmake --build build
